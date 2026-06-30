@@ -1,0 +1,6 @@
+*.json
+*.py
+*.bat
+*.png
+*.log
+etf_positions_backup.json
